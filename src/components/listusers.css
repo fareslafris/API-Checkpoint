@@ -1,0 +1,121 @@
+/* Container principal */
+.user-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 30px;
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #dce6d7;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  transition: background 0.3s ease;
+}
+
+/* Titre */
+.title {
+  text-align: center;
+  color: #1f2a37;
+  margin-bottom: 40px;
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+
+/* Liste des utilisateurs en grille */
+.user-list {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+/* Carte individuelle */
+.user-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  border: 1px solid #e0e4eb;
+}
+
+/* Hover moderne */
+.user-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 25px rgba(0, 0, 0, 0.1);
+  border-color: #4b7de3;
+}
+
+/* Header layout inside a card */
+.user-top {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: linear-gradient(135deg, #dbe6ff, #a8c8ff);
+  border: 1px solid #cdd9f7;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+/* Infos utilisateur */
+.user-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 4px;
+}
+
+.user-name {
+  font-weight: 600;
+  font-size: 1.2rem;
+  color: #1f2a37;
+}
+
+.user-email {
+  font-size: 0.95rem;
+  color: #5c6b7c;
+}
+
+/* Icônes */
+.user-icon, .email-icon {
+  display: inline-block;
+  vertical-align: middle;
+  color: #7b8aa1;
+}
+
+/* Contact utilisateur */
+.user-contact {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+/* États de chargement et d'erreur */
+.loading, .error {
+  text-align: center;
+  padding: 60px;
+  font-size: 1.3rem;
+  font-weight: 500;
+}
+
+.error {
+  color: #e74c3c;
+}
+
+/* Responsive tweaks */
+@media (max-width: 600px) {
+  .user-list {
+    grid-template-columns: 1fr;
+  }
+  .title {
+    font-size: 2rem;
+  }
+}
